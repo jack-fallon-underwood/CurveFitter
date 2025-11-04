@@ -1,0 +1,15 @@
+C:\Users\Owner\Documents\curvefitting\bin\Debug\net7.0\CurveFitting.exe
+C:\Users\Owner\Documents\curvefitting\bin\Debug\net7.0\CurveFitting.deps.json
+C:\Users\Owner\Documents\curvefitting\bin\Debug\net7.0\CurveFitting.runtimeconfig.json
+C:\Users\Owner\Documents\curvefitting\bin\Debug\net7.0\CurveFitting.dll
+C:\Users\Owner\Documents\curvefitting\bin\Debug\net7.0\CurveFitting.pdb
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.AssemblyInfoInputs.cache
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.AssemblyInfo.cs
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.dll
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\refint\CurveFitting.dll
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.pdb
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\CurveFitting.genruntimeconfig.cache
+C:\Users\Owner\Documents\curvefitting\obj\Debug\net7.0\ref\CurveFitting.dll

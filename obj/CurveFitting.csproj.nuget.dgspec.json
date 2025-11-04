@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Owner\\Documents\\CurveFitting\\CurveFitting.csproj": {}
+    "C:\\Users\\Owner\\Documents\\curvefitting\\CurveFitting.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Owner\\Documents\\CurveFitting\\CurveFitting.csproj": {
+    "C:\\Users\\Owner\\Documents\\curvefitting\\CurveFitting.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Owner\\Documents\\CurveFitting\\CurveFitting.csproj",
+        "projectUniqueName": "C:\\Users\\Owner\\Documents\\curvefitting\\CurveFitting.csproj",
         "projectName": "CurveFitting",
-        "projectPath": "C:\\Users\\Owner\\Documents\\CurveFitting\\CurveFitting.csproj",
+        "projectPath": "C:\\Users\\Owner\\Documents\\curvefitting\\CurveFitting.csproj",
         "packagesPath": "C:\\Users\\Owner\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Owner\\Documents\\CurveFitting\\obj\\",
+        "outputPath": "C:\\Users\\Owner\\Documents\\curvefitting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Owner\\AppData\\Roaming\\NuGet\\NuGet.Config"
